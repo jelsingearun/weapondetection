@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+.env.local
+
+# Build/Cache directories
+dist/
+build/
+__pycache__/
+*.pyc
+.pytest_cache/
+test-results/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large models (Optional, but 40MB is allowed on GitHub)
+# yolo11m.pt 
+
+# IDE
+.vscode/
